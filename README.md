@@ -1,173 +1,226 @@
-# Hostel Management System
+# 🏠 Hostel Management System
 
-## Project Overview
+A modern, full-stack hostel management application built with React, Node.js, and MongoDB. Features persistent authentication, beautiful UI with dark/light mode, and role-based access control.
 
-The Hostel Management System is a comprehensive solution for managing hostel operations efficiently. The system includes features for room allocation, maintenance requests, billing, resident information management, and financial reporting. It aims to streamline workflows and enhance user experience for hostel administrators, staff, and residents.
+## ✨ Features
 
----
+- **🔐 Persistent Authentication**: Cookie-based authentication with automatic session management
+- **🌙 Dark/Light Mode**: Beautiful theme switching with system preference detection
+- **👥 Role-Based Access**: Admin, Staff, and Resident roles with different permissions
+- **🎨 Modern UI**: Beautiful, responsive design with Framer Motion animations
+- **📱 Mobile-First**: Optimized for all device sizes
+- **🔒 Secure**: HTTP-only cookies, JWT tokens, and proper CORS configuration
+- **⚡ Fast**: Built with Vite for lightning-fast development and builds
+- **🎭 Theme Persistence**: Remembers user's theme preference across sessions
 
-## Demo Login Credentials
+## 🚀 Quick Start
 
-### Admin
+### Prerequisites
 
-USER: azardevacc@gmail.com  
- PASS: azardev@123
+- Node.js (v16 or higher)
+- MongoDB
+- npm or yarn
 
-### Staff
+### Backend Setup
 
-USER: suriya@gmail.com  
- PASS: 123
-
-### Resident
-
-USER: 3rdmysteryunknown@gmail.com  
- PASS: 123
-
-### PAYPAL Demo buyer Account
-
-USER: sb-u43cpa35356240@personal.example.com  
- PASS: m.)\_!Z4S
-
-login using this account and test payment
-
-## Key Features
-
-### 1. Room Allocation
-
-- **Room Management**: Manage room availability and allocation.
-- **Resident Assignment**: Assign rooms to residents based on preferences and availability.
-- **Real-Time Updates**: View and update room assignments, including check-ins and check-outs.
-- **Admin Dashboard**: Real-time data on room occupancy and availability for administrators.
-
-### 2. Maintenance Requests
-
-- **Request Submission**: Residents can submit detailed maintenance requests with issue descriptions and priority levels.
-- **Task Management**: Interface for staff to review, assign, and manage maintenance tasks.
-- **Status Tracking**: Track maintenance request statuses and provide updates to residents.
-
-### 3. Billing and Payments
-
-- **Billing System**: Calculate and manage resident charges, including room fees, utilities, and additional services.
-- **Invoice Management**: Generate invoices, process payments, and track payment history.
-- **Additional Features**: Manage discounts, late fees, and payment plans.
-
-### 4. Resident Information Management
-
-- **Resident Profiles**: Store comprehensive resident information, including personal details and emergency contacts.
-- **Record Updates**: Update resident records with check-in/check-out information and room changes.
-- **Profile Management**: View and manage detailed resident profiles.
-
-### 5. Financial Reporting
-
-- **Report Generation**: Create detailed financial reports, including revenue, expenses, and occupancy rates.
-- **Performance Analysis**: Track and analyze financial performance over time.
-- **Graphical Insights**: Provide visual representations using charts and graphs.
-
-### 6. User Roles and Permissions
-
-- **Role Management**: Define user roles (e.g., administrators, staff, residents) with appropriate access permissions.
-- **Account Management**: Manage user accounts and roles via an intuitive interface.
-
-### 7. User Interface
-
-- **Intuitive Design**: User-friendly interface for managing hostel operations.
-- **Streamlined Navigation**: Clear navigation and easy access to information.
-- **Admin Tools**: Simplify workflows for administrators and staff.
-
-### 8. Integration and Data Management
-
-- **System Integration**: Integrate with external systems such as payment gateways PayPal and Gmail services.
-- **Data Security**: Implement data backup and security measures to protect resident and financial data.
-
-### 9. Notifications and Alerts
-
-- **Event Alerts**: Notify residents and staff about important events like maintenance updates or billing reminders.
-- **Notifications**: Send alerts via Gmail
-
----
-
-## Tech Stack
-
-| **Component**             | **Technology**          |
-| ------------------------- | ----------------------- |
-| **Frontend**              | React.js                |
-| **Styling**               | TailwindCSS             |
-| **Backend**               | Node.js with Express.js |
-| **Database**              | MongoDB                 |
-| **Payment Gateways**      | PayPal                  |
-| **Notification Services** | NodeMailer              |
-
----
-
-## Goals
-
-- Simplify and automate hostel operations.
-- Provide a seamless experience for administrators, staff, and residents.
-- Ensure data security and efficient management of resources.
-
----
-
-## How to Get Started
-
-1. **Clone the Repository**:
+1. **Navigate to backend directory:**
 
    ```bash
-   git clone https://github.com/ajardeen/Hostel-Management-Frontend.git
+   cd Hostel_Management_Backend
    ```
 
-2. **Install Dependencies**:
+2. **Install dependencies:**
 
    ```bash
    npm install
    ```
 
-3. **Configure Environment Variables**:
+3. **Create environment file:**
 
-   Create a `.env` file in the `backend` directory with the following:
-
-   ```env
-   PORT=your_port_number
-   MONGODB_URL=your_mongodb_connection_string
-   JWT_SECRET=your_jwt_secret
-   JWT_EXPIRE=your_jwt_expiration_time
-   SMTP_HOST=your_smtp_host
-   SMTP_PORT=your_smtp_port
-   SMTP_USER=your_smtp_user
-   SMTP_PASS=your_smtp_password
-   SMTP_FROM=your_smtp_from_email
+   ```bash
+   cp .env.example .env
+   # Edit .env with your MongoDB connection string and JWT secret
    ```
 
-4. **Start Development Server**:
+4. **Start the server:**
+
+   ```bash
+   npm start
+   ```
+
+   The backend will run on `http://localhost:5000`
+
+### Frontend Setup
+
+1. **Navigate to frontend directory:**
+
+   ```bash
+   cd hoste_frontend
+   ```
+
+2. **Install dependencies:**
+
+   ```bash
+   npm install
+   ```
+
+3. **Start development server:**
 
    ```bash
    npm run dev
    ```
 
-5. **Access the System**:
-   Navigate to the local development URL to start using the system.
+   The frontend will run on `http://localhost:5173`
 
----
+## 🔑 Demo Credentials
 
-## Screenshots
+### Admin Account
 
-ADMIN
-![Admin Dashboard](/src/assets/Hostel_ScreenShots%207.png)
-![Admin Room](/src/assets/Hostel_ScreenShots%206.png)
-![Admin Account](/src/assets/Hostel_ScreenShots%204.png)
-![Admin Payments](/src/assets/Hostel_ScreenShots%205.png)
-Resident
-![Resident Room](/src/assets/Hostel_ScreenShots%203.png)
-![Resident Issue](/src/assets/Hostel_ScreenShots%202.png)
-![Resident Issue](/src/assets/Hostel_ScreenShots%201.png)
-Staff
-![Staff Maintenace](/src/assets/Hostel_ScreenShots%208.png)
+- **Email:** azardevacc@gmail.com
+- **Password:** azardev@123
 
-and many more...
+### Staff Account
 
----
+- **Email:** staff@hostel.com
+- **Password:** staff123
 
-## Contact
+### Resident Account
 
-For any inquiries or support, please contact:
+- **Email:** resident@hostel.com
+- **Password:** resident123
 
-- **Email**: mnazar87540@gmail.com
+## 🏗️ Project Structure
+
+```
+Hostel-Management-mern/
+├── hoste_frontend/          # React frontend
+│   ├── src/
+│   │   ├── components/      # Reusable UI components
+│   │   ├── contexts/        # Theme and Auth contexts
+│   │   ├── pages/          # Page components
+│   │   ├── services/       # Authentication and API services
+│   │   └── utils/          # Utility functions
+│   └── package.json
+├── Hostel_Management_Backend/  # Node.js backend
+│   ├── Controllers/        # Business logic
+│   ├── Models/            # Database models
+│   ├── Routes/            # API endpoints
+│   ├── Middlewares/       # Authentication middleware
+│   └── server.js          # Main server file
+└── README.md
+```
+
+## 🔧 Configuration
+
+### Environment Variables
+
+#### Backend (.env)
+
+```env
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret_key
+NODE_ENV=development
+```
+
+#### Frontend (.env)
+
+```env
+VITE_API_URL=http://localhost:5000/api
+```
+
+### API Endpoints
+
+- `POST /api/auth/register` - User registration
+- `POST /api/auth/login` - User login
+- `POST /api/auth/logout` - User logout
+- `GET /api/auth/me` - Get current user
+- `GET /api/auth/userdashboard` - User dashboard
+
+## 🎨 UI Components
+
+- **NavBar**: Responsive navigation with user authentication status and theme toggle
+- **ThemeToggle**: Beautiful theme switcher with smooth animations
+- **LoginPage**: Beautiful login form with image carousel and dark mode support
+- **ProtectedRoutes**: Route protection based on authentication
+- **LoadingButton**: Reusable loading button component
+- **Toast Notifications**: User feedback with react-toastify
+- **AuthStatus**: Debug component for development (shows auth state)
+
+## 🌙 Theme System
+
+### Features
+
+- **Automatic Detection**: Detects system theme preference
+- **Persistent Storage**: Remembers user's choice in localStorage
+- **Smooth Transitions**: Beautiful animations between themes
+- **CSS Variables**: Dynamic color schemes for both themes
+- **Component Integration**: All components automatically adapt to theme
+
+### Usage
+
+```jsx
+import { useTheme } from "../contexts/ThemeContext";
+
+const { isDarkMode, toggleTheme, theme } = useTheme();
+
+// Toggle theme
+<button onClick={toggleTheme}>{isDarkMode ? "🌞" : "🌙"}</button>;
+```
+
+## 🔐 Authentication Flow
+
+1. **Login**: User submits credentials → Server validates → Sets HTTP-only cookies
+2. **Session**: Cookies automatically sent with requests → Middleware validates JWT
+3. **Logout**: Clears cookies and redirects to home page
+4. **Persistence**: Authentication state maintained across browser sessions
+5. **Theme Persistence**: User's theme preference saved and restored
+
+## 🚀 Deployment
+
+### Backend
+
+- Set `NODE_ENV=production` in environment
+- Update CORS origins for production domain
+- Use HTTPS in production for secure cookies
+
+### Frontend
+
+- Update `VITE_API_URL` to production backend URL
+- Build with `npm run build`
+- Deploy to your preferred hosting service
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## 📝 License
+
+This project is licensed under the MIT License.
+
+## 🆘 Support
+
+If you encounter any issues or have questions:
+
+1. Check the console for error messages
+2. Verify your environment variables
+3. Ensure MongoDB is running
+4. Check network connectivity between frontend and backend
+5. Use the AuthStatus debug component to check authentication state
+
+## 🔄 Recent Updates
+
+- ✅ Enhanced authentication with cookie-based sessions
+- ✅ **NEW: Dark/Light mode theme system**
+- ✅ **NEW: Theme persistence across sessions**
+- ✅ Improved UI with modern design and animations
+- ✅ Better error handling and user feedback
+- ✅ Responsive navigation with user status and theme toggle
+- ✅ Environment-based configuration
+- ✅ Enhanced security with HTTP-only cookies
+- ✅ **NEW: Smooth theme transitions and animations**
+- ✅ **NEW: System theme preference detection**
